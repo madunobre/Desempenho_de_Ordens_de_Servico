@@ -1,4 +1,4 @@
-/*Projeto 01 - Analise de Ordens de Serviço | Consultas básicas: SELECT, WHERE, ORDER BY, TOP*/
+/*PROJETO - DESEMPENHO DE ORDENS DE SERVIÇO | Consultas básicas: SELECT, WHERE, ORDER BY, TOP*/
 
 -- Mostrar todas as linhas da tabela equipes 
 select * from equipes;
