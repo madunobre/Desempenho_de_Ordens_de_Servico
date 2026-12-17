@@ -1,0 +1,8 @@
+﻿id_tipo_servico,tipo_servico,prazo_dias,prioridade,exige_escavacao
+1,Vazamento de rede,2,Urgente,Sim
+2,Ligação nova,7,Normal,Sim
+3,Corte por inadimplência,3,Normal,Não
+4,Religação,1,Urgente,Não
+5,Troca de hidrômetro,5,Normal,Não
+6,Desobstrução de esgoto,2,Urgente,Não
+7,Vazamento em ramal,2,Urgente,Sim
